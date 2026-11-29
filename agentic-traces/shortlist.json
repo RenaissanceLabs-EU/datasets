@@ -1,0 +1,427 @@
+{
+  "audited_at": "2026-11-29",
+  "results": [
+    {
+      "id": "mercor/apex-agents",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "nvidia/Open-SWE-Traces",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "zlab-princeton/SWEeper-Bench-traces",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "SeerRay-Lab/RealMobile",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "aisa-group/PostTrainBench-Trajectories",
+      "status": "no_viewer_splits",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "SALT-NLP/SWE-chat",
+      "status": "viewer_error:HTTPError",
+      "live_license": "odc-by"
+    },
+    {
+      "id": "nebius/SWE-agent-trajectories",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 80036
+    },
+    {
+      "id": "foreverCuSO4/transfer-bench-trajectories-20260901-fleet256",
+      "status": "viewer_error:HTTPError",
+      "live_license": "mit"
+    },
+    {
+      "id": "jedisct1/security-audits",
+      "status": "ok",
+      "tier": "A",
+      "kind": "coding agents",
+      "downloads": 25077,
+      "live_license": "mit",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 35219,
+      "sampled": 100,
+      "avg_asst_turns": 4.0,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "nebius/SWE-rebench-openhands-trajectories",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "CooperBench/trajectories",
+      "status": "viewer_error:HTTPError",
+      "live_license": "mit"
+    },
+    {
+      "id": "webarena-x/webarena-infinity-trajectories",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "mit",
+      "rows_total": 23622
+    },
+    {
+      "id": "choucsan/mimo-claude-code-traces-1k",
+      "status": "ok",
+      "tier": "A",
+      "kind": "coding agents",
+      "downloads": 14688,
+      "live_license": "mit",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 1017,
+      "sampled": 100,
+      "avg_asst_turns": 5.2,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "SWE-bench/SWE-smith-trajectories",
+      "status": "ok",
+      "tier": "A",
+      "kind": "coding agents",
+      "downloads": 17911,
+      "live_license": "mit",
+      "license_verified": true,
+      "config": "default",
+      "split": "tool",
+      "rows_total": 24100,
+      "sampled": 100,
+      "avg_asst_turns": 26.2,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 7.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 93.0
+    },
+    {
+      "id": "Qwen/BabelArena",
+      "status": "viewer_error:HTTPError",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "razzant/ouroboros-clbench-traces",
+      "status": "unparsed_schema(0/6)",
+      "live_license": "mit,apache-2.0",
+      "rows_total": 6
+    },
+    {
+      "id": "internlm/WildClawBench-Trajectories",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "mit",
+      "rows_total": 720
+    },
+    {
+      "id": "YuvrajSingh9886/androidlife-public",
+      "status": "unparsed_schema(0/60)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 60
+    },
+    {
+      "id": "Hcompany/trajectories",
+      "status": "viewer_error:HTTPError",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "NousResearch/hermes-function-calling-v1",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 20786,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "func_calling_singleturn",
+      "split": "train",
+      "rows_total": 1893,
+      "sampled": 100,
+      "avg_asst_turns": 1.0,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "AlienKevin/SWE-ZERO-12M-trajectories",
+      "status": "viewer_error:HTTPError",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "lockon/glaive_toolcall_en",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 20047,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 1000,
+      "sampled": 100,
+      "avg_asst_turns": 2.7,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "open-thoughts/AgentTrove",
+      "status": "ok",
+      "tier": "A",
+      "kind": "terminal agents",
+      "downloads": 9586,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 1696847,
+      "sampled": 100,
+      "avg_asst_turns": 4.9,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "alexshpunt/explicit-edit-benchmark",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 263
+    },
+    {
+      "id": "ScaleAI/MCP-Atlas",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 500
+    },
+    {
+      "id": "YijiaFan/CaPtain-SFT-Data",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "mit",
+      "rows_total": 27573
+    },
+    {
+      "id": "Zhanli-Li/DataWorld-Bench",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "apache-2.0",
+      "rows_total": 100
+    },
+    {
+      "id": "ENERZAiKR/UltraData-SFT-Agent-2609-ko",
+      "status": "viewer_error:HTTPError",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "KaiserWhoLearns/ReasiningEffortTrajec",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0,cc-by-nc-sa-4.0",
+      "rows_total": 6265
+    },
+    {
+      "id": "oro-agents/smb-bench",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "Agent-Ark/Toucan-1.5M",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 15942,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "Kimi-K2",
+      "split": "train",
+      "rows_total": 518516,
+      "sampled": 100,
+      "avg_asst_turns": 9.5,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 1.0,
+      "clean_score": 99.5
+    },
+    {
+      "id": "Lego-X/LegoFlow-SWE",
+      "status": "ok",
+      "tier": "A",
+      "kind": "coding agents",
+      "downloads": 12080,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "trajectories-opencode",
+      "split": "train",
+      "rows_total": 5014,
+      "sampled": 100,
+      "avg_asst_turns": 99.3,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "FineEnvs/SmolDataEnvs-sft",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 13483,
+      "live_license": "mit",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 4677,
+      "sampled": 100,
+      "avg_asst_turns": 5.3,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "alibayram/luciole-distill-pilot",
+      "status": "viewer_error:HTTPError",
+      "live_license": "cc-by-4.0"
+    },
+    {
+      "id": "jupyter-agent/jupyter-agent-dataset",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 20809,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "default",
+      "split": "thinking",
+      "rows_total": 5489,
+      "sampled": 100,
+      "avg_asst_turns": 5.7,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "Agent-as-Policy/agent-as-policy-sim",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 2100
+    },
+    {
+      "id": "harvardMadsys/freeinference_agentic_trace",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 106
+    },
+    {
+      "id": "rmems/long-horizon-coding-trajectories",
+      "status": "viewer_error:HTTPError",
+      "live_license": "apache-2.0"
+    },
+    {
+      "id": "nvidia/Nemotron-SFT-Math-v4",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 12849,
+      "live_license": "cc-by-4.0,cc-by-sa-4.0",
+      "license_verified": false,
+      "config": "default",
+      "split": "train",
+      "rows_total": 545431,
+      "sampled": 100,
+      "avg_asst_turns": 1.0,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "risenlab/agentlogs",
+      "status": "unparsed_schema(0/100)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 635886
+    },
+    {
+      "id": "BeheraBoi/yasha-v200-traces",
+      "status": "viewer_error:HTTPError",
+      "live_license": "mit"
+    },
+    {
+      "id": "RogoAI/big-finance-benchmark",
+      "status": "unparsed_schema(0/50)",
+      "live_license": "cc-by-4.0",
+      "rows_total": 50
+    },
+    {
+      "id": "johanneskirmayr/car-bench-dataset",
+      "status": "unparsed_schema(0/50)",
+      "live_license": "mit",
+      "rows_total": 50
+    },
+    {
+      "id": "openbmb/UltraData-SFT-Agent-2609",
+      "status": "ok",
+      "tier": "C",
+      "kind": "tool-calling",
+      "downloads": 12464,
+      "live_license": "apache-2.0",
+      "license_verified": true,
+      "config": "Code-Agent",
+      "split": "train",
+      "rows_total": 22770,
+      "sampled": 100,
+      "avg_asst_turns": 51.8,
+      "consec_loop_pct": 0.0,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 100.0
+    },
+    {
+      "id": "armand0e/claude-fable-5-claude-code",
+      "status": "ok",
+      "tier": "A",
+      "kind": "coding agents",
+      "downloads": 6146,
+      "live_license": "mit",
+      "license_verified": true,
+      "config": "default",
+      "split": "train",
+      "rows_total": 63,
+      "sampled": 63,
+      "avg_asst_turns": 69.7,
+      "consec_loop_pct": 1.6,
+      "spread_repeat_pct": 0.0,
+      "doom_suffix_pct": 0.0,
+      "malformed_pct": 0.0,
+      "clean_score": 98.4
+    }
+  ]
+}
